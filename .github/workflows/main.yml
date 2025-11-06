@@ -1,4 +1,4 @@
-name: TeeEvo
+name: TeeHanen
 
 on:
   workflow_dispatch:
